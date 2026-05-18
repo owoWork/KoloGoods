@@ -1,0 +1,1 @@
+Frontend placeholder for KoloGoods. Start here to build the Next.js app. Pages and components should be added under `frontend/pages` and `frontend/components`.
