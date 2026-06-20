@@ -194,14 +194,4 @@ We welcome contributions. Please:
 3. Write tests for new features
 4. Submit a pull request with a clear description
 
-## License
 
-MIT License - see `LICENSE` file for details.
-
-## Support
-
-For questions or issues:
-
-- Open a GitHub issue
-- Check existing documentation in each folder
-- Review contract ABI and API documentation
